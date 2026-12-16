@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background-image: url("images/desktop/image-header.jpg");
+  height: 100vh;
+  background-size: cover;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  color: white;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.last-child{
+  padding: 7px 12px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+}
+.last-child:hover{
+  background-color: rgba(255, 255, 255, 0.603);
+  cursor: pointer;
+  transition: 0.5s ease-in-out;
+}
+
+header div{
+    text-align: center;
+    color: white;
+    margin-top: 30vh;
+}
+header img{
+    margin-top: 10vh;
+height: 150px;
+}
+.oba{
+    font-size: 60px;
+}
+.car .pen, .car .toy {
+  display: flex;
+  align-items: center;
+}
+.pen div{
+  width: 50%;
+}
+
+.wire {
+  display: flex;
+  align-items:center ;
+/* gap: 0; */
+
+}
+.wire div{
+  width: 50%;
+  /* padding-bottom:10px; */
+  
+}
+.boy{
+  display: flex;
+  align-items: center;
+}
+.car .fun .all{
+  background-image: url(images/desktop/image-graphic-design.jpg);
+  width: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
+  padding-top: 50vh;
+  text-align: center;
+}
+.car .fun  .cat{
+   background-image: url(images/desktop/image-photography.jpg);
+  width: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
+  padding-top: 50vh;
+  text-align: center;
+}
+.fun{
+  display: flex;
+}
+.second-section{
+background-color: white;
+padding: 100px;
+text-align: center;
+
+}
+.second-section aside{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.one img, .two img, .four img{
+  border-radius: 100px;
+  width: 15%;
+}
+.second-section .mou{
+  color: grey;
+}
+aside p{
+  font-size: small;
+}
+.do{
+  width: 100%;
+}
+footer{
+  background-color:  hsl(167, 34%, 41%);
+  padding-top: 50px;
+}   
+footer h1{
+  color:  hsl(167, 40%, 24%);
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bolder;
+  font-size: 32px;
+  padding-bottom:30px;
+}
+footer div{
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+footer div a{
+  color:hsl(167, 40%, 24%) ;
+  text-decoration: none;
+}
+footer div a:hover{
+  text-decoration: solid underline;
+  color: white;
+}
+.social{
+  margin-top: 60px;
+  justify-content: center;
+}
+.social img{
+  width: 20px;
+  height: 20px;
+}
+.link{
+  text-decoration: wavy underline  hsl(51, 100%, 49%) 3px;
+  cursor: pointer;
+}
+.link-2{
+  text-decoration: wavy underline  hsl(7, 99%, 70%) 3px;
+  cursor: pointer;
+}
+.link:hover{
+  text-decoration-style: solid ;
+}
+.link-2:hover{
+  text-decoration-style: solid;
+}
+footer div img:hover{
+  filter: brightness(0) invert(1);
+} 
